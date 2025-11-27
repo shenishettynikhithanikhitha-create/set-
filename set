@@ -1,0 +1,4 @@
+let loading = setInterval(() => {
+  console.log("Loading...");
+}, 1000);
+
